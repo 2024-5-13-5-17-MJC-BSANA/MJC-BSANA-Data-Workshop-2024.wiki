@@ -2,8 +2,7 @@
 
 After defining databases and the data management plan, we go into the data acquisition stage. We will look at best ways to collect data, potential data sources and repositories and different possibilities to extract data from the web. 
 
-Data clinic with OpenRefine
-In this session, we introduce a freeware and open-source web-based tool called [OpenRefine](https://openrefine.org/) to clean and manage datasets. 
+Data clinic with OpenRefine: In this session, we introduce a freeware and open-source web-based tool called [OpenRefine](https://openrefine.org/) to clean and manage datasets. 
 
 For this session, you need to download and install OpenRefine:
 
