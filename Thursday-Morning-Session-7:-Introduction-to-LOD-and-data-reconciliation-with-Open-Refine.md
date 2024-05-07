@@ -1,3 +1,7 @@
+Thursday, May 16, 2024, 11:00 am–4:00 pm (EDT)
+Morning Session Start: 11 am ET / 4 pm BT / 8 am PT
+Morning Session Finish: 1 pm ET / 6 pm BT / 10 am PT
+
 Intro to LOD, main concepts and resources
 
 This session introduces the concept of the Semantic Web and Linked Open Data Technologies (LOD) and its application to cultural heritage data as a way to interconnect, analyse and share digital collections. We discuss a series of resources that draw on these technologies and present a number of case studies to explore the research and dissemination value of LOD. 
