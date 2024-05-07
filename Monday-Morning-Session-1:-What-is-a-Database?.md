@@ -1,1 +1,7 @@
-This session explores databases and main concepts related to them such as data and metadata, the different types of databases and  good practice for generating and collecting data in a structured way. We also look at different metadata standards used to collect and record information such as [Dublin Core](https://www.dublincore.org/), [CIDOC CRM](https://www.cidoc-crm.org/), MCEMS.
+This session explores databases and main concepts related to them such as data and metadata, the different types of databases and  good practice for generating and collecting data in a structured way. We also look at different metadata standards used to collect and record information such as:
+
+- [Dublin Core](https://www.dublincore.org/)
+- [CIDOC CRM](https://www.cidoc-crm.org/)
+- [MCEMS Material Culture Ethnography Metadata Schema](https://drs.britishmuseum.org/projects/Material_Culture_Ethnography_Metadata_Schema/92684/)
+
+No special software is required for this session.
