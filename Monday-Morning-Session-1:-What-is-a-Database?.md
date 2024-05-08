@@ -1,8 +1,8 @@
 **Morning Session Monday, May 13, 2024**
 
-This session explores databases and main concepts related to them. We will look at questions such as What is metadata? How can data be recorded in a strcutured way? What is the difference between data and metadata? We will also look at different metadata standards used to collect and record information within the GLAM sector (Galeries, Libraries, Archives and Museums). 
+This session explores research databases and main concepts related to them. We will look at questions such as What is a database? What is metadata? How can data be recorded in a strcutured way? or What is the difference between data and metadata? We will also look at different metadata standards used to collect and record information within the GLAM sector (Galeries, Libraries, Archives and Museums). 
 
-In this session will discuss examples of best practice in information management for research purposes, including the data life-cycle, the importance of backing up and planning ahead, and Virtual Research Environments.  
+We will also discuss examples of best practices in information management for research purposes, including the data life-cycle, the importance of backing up and planning ahead and Virtual Research Environments.  
 
 **Other resources**
 
