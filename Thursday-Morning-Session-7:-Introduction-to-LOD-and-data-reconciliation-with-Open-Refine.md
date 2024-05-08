@@ -23,4 +23,4 @@ For this session, you need to download and install OpenRefine:
 3. Select the right version based on your machine. 
 4. Download the folder. 
 5. Run the installation app. 
-6. When you run the programme, a browser window will open.
+6. When you run the program, a browser window will open.
