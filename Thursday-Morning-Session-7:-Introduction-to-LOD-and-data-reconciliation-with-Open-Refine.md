@@ -1,6 +1,4 @@
-Thursday, May 16, 2024, 11:00 am–4:30 pm (EDT)
-Morning Session Start: 11 am ET / 4 pm BT / 8 am PT
-Morning Session Finish: 1 pm ET / 6 pm BT / 10 am PT
+**Thursday, May 16, 2024**
 
 **Intro to LOD, main concepts and resources**
 
