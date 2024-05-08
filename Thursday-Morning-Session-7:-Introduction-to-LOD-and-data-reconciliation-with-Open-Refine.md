@@ -1,10 +1,15 @@
-Thursday, May 16, 2024, 11:00 am–4:00 pm (EDT)
+Thursday, May 16, 2024, 11:00 am–4:30 pm (EDT)
 Morning Session Start: 11 am ET / 4 pm BT / 8 am PT
 Morning Session Finish: 1 pm ET / 6 pm BT / 10 am PT
 
-Intro to LOD, main concepts and resources
+**Intro to LOD, main concepts and resources**
 
 This session introduces the concept of the Semantic Web and Linked Open Data Technologies (LOD) and its application to cultural heritage data as a way to interconnect, analyse and share digital collections. We discuss a series of resources that draw on these technologies and present a number of case studies to explore the research and dissemination value of LOD. 
 
 Reconciliation with Open Refine 
 In the second part of the session we will use [OpenRefine](https://openrefine.org/) to learn how to reconcile different datasets. 
+
+Required readings
+
+* Zuiderwijk, A., Jeffery, K., & Janssen, M. (2012). "The Potential of Metadata for Linked Open Data and its Value for Users and Publishers." JeDEM - EJournal of EDemocracy and Open Government 4(2), 222-244. Available: https://doi.org/10.29379/jedem.v4i2.138.
+* Hugh A. Cayless. 2019. "Sustaining Linked Ancient World Data." In ed. Monica Berti, Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution. De Gruyter Saur. Available: https://doi.org/10.1515/9783110599572-004.
