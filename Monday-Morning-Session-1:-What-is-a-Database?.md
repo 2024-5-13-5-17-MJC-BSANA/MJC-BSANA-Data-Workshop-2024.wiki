@@ -2,7 +2,7 @@
 
 This session explores research databases and main concepts related to them. We will look at questions such as What is a database? What is metadata? How can data be recorded in a structured way? or What is the difference between data and metadata? We also look at different metadata standards used to collect and record information within the GLAM sector (Galeries, Libraries, Archives and Museums). During the session, we will also discuss examples of best practices in information management for research purposes, including the data life-cycle, the importance of backing up and planning ahead, and Virtual Research Environments.
 
-Session outline:
+**Session outline:**
 
 1. The Data Lifecycle
 2. What is a database?
