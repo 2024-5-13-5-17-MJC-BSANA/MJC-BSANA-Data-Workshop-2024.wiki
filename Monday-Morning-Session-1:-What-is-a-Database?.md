@@ -5,12 +5,12 @@ This session explores research databases and main concepts related to them. We w
 **Session outline:**
 
 1. The Data Lifecycle
-2. What is a database?
-3. Types of Databases
-4. Schemas
-5. Designing your database
-6. Data recording
-7. Command line for file management
+2. Licenses
+3. What is a database?
+4. Types of Databases
+5. Schemas
+6. Designing your database
+7. Data recording
 8. Virtual Research Environments
 
 **Other resources**
@@ -18,6 +18,7 @@ This session explores research databases and main concepts related to them. We w
 - [Dublin Core](https://www.dublincore.org/)
 - [CIDOC CRM](https://www.cidoc-crm.org/)
 - [MCEMS Material Culture Ethnography Metadata Schema](https://drs.britishmuseum.org/projects/Material_Culture_Ethnography_Metadata_Schema/92684/)
+- [Vocabulary Matching Tool] (https://heritagedata.org/vocabularyMatchingTool/)
 
 **Suggested readings**
 
