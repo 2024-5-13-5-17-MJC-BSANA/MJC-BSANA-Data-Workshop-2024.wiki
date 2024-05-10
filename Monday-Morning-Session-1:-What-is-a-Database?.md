@@ -18,7 +18,7 @@ This session explores research databases and main concepts related to them. We w
 - [Dublin Core](https://www.dublincore.org/)
 - [CIDOC CRM](https://www.cidoc-crm.org/)
 - [MCEMS Material Culture Ethnography Metadata Schema](https://drs.britishmuseum.org/projects/Material_Culture_Ethnography_Metadata_Schema/92684/)
-- [Vocabulary Matching Tool] (https://heritagedata.org/vocabularyMatchingTool/)
+- [Vocabulary Matching Tool](https://heritagedata.org/vocabularyMatchingTool/)
 
 **Suggested readings**
 
