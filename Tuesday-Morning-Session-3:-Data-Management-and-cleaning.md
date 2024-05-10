@@ -4,7 +4,7 @@ After defining databases and the data management plan, we go into the data acqui
 
 Data clinic with OpenRefine: In this session, we introduce a freeware and open-source web-based tool called [OpenRefine](https://openrefine.org/) to clean and manage datasets. 
 
-Data 
+**Exercise: **
 
 For this session, you need to download and install OpenRefine:
 
