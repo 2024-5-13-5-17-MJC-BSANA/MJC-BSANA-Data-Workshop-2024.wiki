@@ -24,7 +24,7 @@ For this session, you need to download and install OpenRefine:
 **Resources:**
 
 OpenRefine
-[User Manual](https://docs.openrefine.org/)
-[Video Tutorials](https://openrefine.org/)
-Verborgh, R., De Wilde, M. (2013). Using OpenRefine. Birmingham-Mumbai: Packt Publishing. (The book is styled on a Cookbook, containing recipes - combined with free datasets – from data analysis and error fixing to linking your dataset to the Web. No prior knowledge of OpenRefine is required, as it starts from the very beginning and gradually reveals more advanced features)
+* [User Manual](https://docs.openrefine.org/)
+* [Video Tutorials](https://openrefine.org/)
+* Verborgh, R., De Wilde, M. (2013). Using OpenRefine. Birmingham-Mumbai: Packt Publishing. (The book is styled on a Cookbook, containing recipes - combined with free datasets – from data analysis and error fixing to linking your dataset to the Web. No prior knowledge of OpenRefine is required, as it starts from the very beginning and gradually reveals more advanced features)
 
