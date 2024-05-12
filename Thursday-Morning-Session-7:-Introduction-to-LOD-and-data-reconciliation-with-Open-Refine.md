@@ -13,6 +13,7 @@ In the second part of the session, we will use [OpenRefine](https://openrefine.o
 * [Pleiades](https://pleiades.stoa.org/)
 * [Trismegistos](https://www.trismegistos.org/)
 * [Nomisma](https://nomisma.org/)
+   * [Nosmima SPARQL endpoint](https://nomisma.org/sparql/)
 * [Chronontology](https://chronontology.dainst.org/)
 * [Getty vocabularies](https://www.getty.edu/research/tools/vocabularies/)
 * [Arachne Idai Objects](https://arachne.dainst.org/)
