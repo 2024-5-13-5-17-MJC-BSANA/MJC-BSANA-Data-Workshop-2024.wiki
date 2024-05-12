@@ -10,8 +10,8 @@ In the second part of the session, we will use [OpenRefine](https://openrefine.o
 **Resources**
 
 * [Geonames](https://www.geonames.org/)
-* [Pleaides] (https://pleiades.stoa.org/)
-* [Trismegistos] (https://www.trismegistos.org/)
+* [Pleiades](https://pleiades.stoa.org/)
+* [Trismegistos](https://www.trismegistos.org/)
 
 
 
