@@ -12,8 +12,10 @@ In the second part of the session, we will use [OpenRefine](https://openrefine.o
 * [Geonames](https://www.geonames.org/)
 * [Pleiades](https://pleiades.stoa.org/)
 * [Trismegistos](https://www.trismegistos.org/)
-
-
+* [Nomisma](https://nomisma.org/)
+* [Chronontology](https://chronontology.dainst.org/)
+* [Getty vocabularies](https://www.getty.edu/research/tools/vocabularies/)
+* [Arachne Idai Objects](https://arachne.dainst.org/)
 
 **Suggested readings**
 
