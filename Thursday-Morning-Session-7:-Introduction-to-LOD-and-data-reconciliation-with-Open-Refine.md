@@ -12,11 +12,13 @@ In the second part of the session, we will use [OpenRefine](https://openrefine.o
 * [Geonames](https://www.geonames.org/)
 * [Pleiades](https://pleiades.stoa.org/)
 * [Trismegistos](https://www.trismegistos.org/)
-* [Nomisma](https://nomisma.org/)
-   * [Nosmima SPARQL endpoint](https://nomisma.org/sparql/)
-* [Chronontology](https://chronontology.dainst.org/)
 * [Getty vocabularies](https://www.getty.edu/research/tools/vocabularies/)
 * [Arachne Idai Objects](https://arachne.dainst.org/)
+* [Chronontology](https://chronontology.dainst.org/)
+* [Nomisma](https://nomisma.org/)
+   * [Nosmima SPARQL endpoint](https://nomisma.org/sparql/)
+* [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+* [Wikidata query service](https://query.wikidata.org/)
 
 **Suggested readings**
 
