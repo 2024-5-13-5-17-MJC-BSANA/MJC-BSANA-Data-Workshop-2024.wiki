@@ -18,7 +18,7 @@ In the second part of the session, we will use [OpenRefine](https://openrefine.o
 * [Nomisma](https://nomisma.org/)
    * [Nosmima SPARQL endpoint](https://nomisma.org/sparql/)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
-* [Wikidata query service](https://query.wikidata.org/)
+   * [Wikidata query service](https://query.wikidata.org/)
 
 **Suggested readings**
 
