@@ -24,6 +24,6 @@ This session explores research databases and main concepts related to them. We w
 
 * Carroll, S.R., Herczog, E., Hudson, M. et al. Operationalizing the CARE and FAIR Principles for Indigenous data futures. Sci Data 8, 108 (2021). https://doi.org/10.1038/s41597-021-00892. 
 * Currie, A., & Kilbride, W. 2021. “FAIR Forever? Accountabilities and Responsibilities in the Preservation of Research Data.” International Journal of Digital Curation 16-1. Available: http://www.ijdc.net/article/view/768.
-* Osborne, Jason W. Best practices in data cleaning: A complete guide to everything you need to do before and after collecting your data. Sage publications, 2012.
+* Osborne, Jason W. 2012. Best practices in data cleaning: A complete guide to everything you need to do before and after collecting your data. Sage publications. [Google Link](https://books.google.co.uk/books?hl=en&lr=&id=bzkXBAAAQBAJ&oi=fnd&pg=PP1&dq=best+practice+use+gathering+data&ots=Ey6eWzFBOT&sig=m48uRFbGFJf77Z4I0zyTqTleL2I&redir_esc=y#v=onepage&q=best%20practice%20use%20gathering%20data&f=false)
 * Tyler, Allison Rae Bobyak, Kara Suzuka, and Elizabeth Yakel. 2020. “Complementary data as metadata: building context for the reuse of video records of practice.” International Journal of Digital Curation 15-1. Available: http://www.ijdc.net/article/view/701.
 
