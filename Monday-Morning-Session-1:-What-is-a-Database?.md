@@ -23,4 +23,5 @@ This session explores research databases and main concepts related to them. We w
 **Suggested readings**
 
 * Currie, A., & Kilbride, W. 2021. “FAIR Forever? Accountabilities and Responsibilities in the Preservation of Research Data.” International Journal of Digital Curation 16-1. Available: http://www.ijdc.net/article/view/768
-* Tyler, Allison Rae Bobyak, Kara Suzuka, and Elizabeth Yakel. 2020. “Complementary data as metadata: building context for the reuse of video records of practice.” International Journal of Digital Curation 15-1. Available: http://www.ijdc.net/article/view/701
+* Tyler, Allison Rae Bobyak, Kara Suzuka, and Elizabeth Yakel. 2020. “Complementary data as metadata: building context for the reuse of video records of practice.” International Journal of Digital Curation 15-1. Available: http://www.ijdc.net/article/view/701.
+* Carroll, S.R., Herczog, E., Hudson, M. et al. Operationalizing the CARE and FAIR Principles for Indigenous data futures. Sci Data 8, 108 (2021). https://doi.org/10.1038/s41597-021-00892-
