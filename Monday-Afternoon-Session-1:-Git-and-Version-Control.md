@@ -11,4 +11,5 @@ In this session we will cover the theory and practice of the [GitHub](https://gi
 - Fork / Clone a repository
 
 **Session files**
+<br/>
 [Git and Version Control](https://github.com/2024-5-13-5-17-MJC-BSANA/MJC-BSANA-Data-Workshop-2024/tree/main/day-1-afternoon)
