@@ -1,0 +1,1 @@
+In this session we will cover the theory and practice of the [GitHub](https://github.com/) versioning system. We will show how to use simple desktop tools to interface with GitHub, how to create repositories and shared coding environments, how version control works, and how to access and deploy GitHub resources.
