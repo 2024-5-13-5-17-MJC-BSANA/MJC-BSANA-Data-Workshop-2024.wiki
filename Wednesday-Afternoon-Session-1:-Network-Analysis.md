@@ -1,4 +1,4 @@
-** Introduction to Network Analysis Methodologies and Tools **
+**Introduction to Network Analysis Methodologies and Tools**
 
 Network analysis allows for the modeling of connections between people, places, concepts, and entities in nearly any field of study. We can visualize, describe, and even predict these connections by treating them as data through the use of widely available and free tools.
 
@@ -6,7 +6,7 @@ This workshop will introduce participants to the field of network analysis, with
 
 
 
-** Session outline**
+**Session outline**
 
 - Data practice for network analysis
 - Discussion of network terms and concepts
