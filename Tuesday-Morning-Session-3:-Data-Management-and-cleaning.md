@@ -22,7 +22,7 @@ For this session, you need to download and install OpenRefine:
 4. Download the folder. 
 5. Run the installation app. 
 6. When you run the programme, a browser window will open.
-7. Download this  as csv. 
+7. Download this [data sample] (https://github.com/2024-5-13-5-17-MJC-BSANA/MJC-BSANA-Data-Workshop-2024/blob/main/OpenRefine-exercise-settlements2024.csv) as csv. 
 8. Import the file into OpenRefine.
 9. Explore and evaluate the data to find inconsistencies. 
 10. Clean & transform the data for analysis
