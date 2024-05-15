@@ -2,12 +2,11 @@
 In this session, we move away from the tabular data for a bit to explore other types of data such as images, videos, 3D images etc. 
 
 **Session Outline**
-1. Multidimensional Media
-2. Annotation
+1. File Management with command line
+2. Multidimensional Media
 3. Digital Images Annotation
 4. Digital Video Annotation
-5. Working with Files
-6. Photogrammetry
+5. Photogrammetry
 
 **Software Required**
 
@@ -28,4 +27,11 @@ Please download [ELAN](https://archive.mpi.nl/tla/elan) prior to the session:
 * Download the zip file
 * Run the installer
 * you should now have the software installed in your machine
+
+**Photogrammetry**
+
+Please Download [3DF Zephyr] (ht)tps://www.3dflow.net/3df-zephyr-photogrammetry-software/
+
+Download 3DF Zephyr from the official website and install it on your computer.
+Open the Software: Launch 3DF Zephyr after installation.
 
