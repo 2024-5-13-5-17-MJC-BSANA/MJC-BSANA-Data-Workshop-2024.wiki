@@ -34,7 +34,7 @@ In this session, we use the software [3DF Zephyr](https://www.3dflow.net/3df-zep
 
 Download [3DF Zephyr](https://www.3dflow.net/3df-zephyr-photogrammetry-software/) and install it on your computer.
 Open the Software: Launch 3DF Zephyr after installation.
-Download an image dataset from [3DFlow sample datasets] (https://www.3dflow.net/3df-zephyr-reconstruction-showcase/)
+Download an image dataset from [3DFlow sample datasets](https://www.3dflow.net/3df-zephyr-reconstruction-showcase/)
 
 If you are finding trouble to download this software, you can also try with [Metashape](https://www.agisoft.com/)
 
