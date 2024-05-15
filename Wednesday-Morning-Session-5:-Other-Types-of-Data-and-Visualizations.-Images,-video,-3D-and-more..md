@@ -40,3 +40,5 @@ If you are finding trouble to download this software, you can also try with [Met
 
 Download [Metashape](https://www.agisoft.com/downloads/installer/) in your machine. 
 
+You can download Metashape sample data from the [Metashape repository] (https://www.agisoft.com/downloads/sample-data/)
+
