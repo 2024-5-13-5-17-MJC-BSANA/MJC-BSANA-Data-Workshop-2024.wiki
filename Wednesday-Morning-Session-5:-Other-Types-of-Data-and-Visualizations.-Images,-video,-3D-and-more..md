@@ -30,8 +30,9 @@ Please download [ELAN](https://archive.mpi.nl/tla/elan) prior to the session:
 
 **Photogrammetry**
 
-Please Download [3DF Zephyr] (ht)tps://www.3dflow.net/3df-zephyr-photogrammetry-software/
+In this session, we use the software [3DF Zephyr](https://www.3dflow.net/3df-zephyr-photogrammetry-software/) to create a 3D model using the photogrammetry method. 
 
-Download 3DF Zephyr from the official website and install it on your computer.
+Download [3DF Zephyr](https://www.3dflow.net/3df-zephyr-photogrammetry-software/) and install it on your computer.
 Open the Software: Launch 3DF Zephyr after installation.
+Download an image dataset from [3DFlow sample datasets] (https://www.3dflow.net/3df-zephyr-reconstruction-showcase/)
 
