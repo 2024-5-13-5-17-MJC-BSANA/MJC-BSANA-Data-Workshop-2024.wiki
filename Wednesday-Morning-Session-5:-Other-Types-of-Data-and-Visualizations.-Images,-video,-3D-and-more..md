@@ -1,18 +1,25 @@
 **Multidimensional media**
-In this session, we move away from the tabular data for a bit to explore other types of data such as images, videos etc. 
+In this session, we move away from the tabular data for a bit to explore other types of data such as images, videos, 3D images etc. 
+
+**Session Outline**
+1. Multidimensional Media
+2. Annotation
+3. Digital Images Annotation
+4. Digital Video Annotation
+5. Working with Files
+6. Photogrammetry
+
+**Software Required**
+
+**Image Annotation**
+In this session, we will test the software [VGG Image Annotator (VIA)](https://www.robots.ox.ac.uk/~vgg/software/via/via_demo.html)
+
+VIA is an image annotation tool that can be used to define regions in an image and create textual descriptions of those regions. VIA is an [open source project](https://gitlab.com/vgg/via/) developed at the [Visual Geometry Group](http://www.robots.ox.ac.uk/~vgg/) and released under the BSD-2 clause [license](https://gitlab.com/vgg/via/blob/master/LICENSE)
 
 **Video Annotation**
 In this session, we use the software [ELAN](https://archive.mpi.nl/tla/elan) to annotate videos.
 
-**Session Outline**
-1. Multidimensional Media
-2. Digital Images
-3. Digital Video
-4. Digital Video annotation
-5. 3D images or models
-6. 3D images production
-
-**Software Required**
+"ELAN (Version 6.7) [Computer software]. (2023). Nijmegen: Max Planck Institute for Psycholinguistics, The Language Archive. Retrieved from https://archive.mpi.nl/tla/elan"
 
 Please download [ELAN](https://archive.mpi.nl/tla/elan) prior to the session:
 
@@ -21,10 +28,4 @@ Please download [ELAN](https://archive.mpi.nl/tla/elan) prior to the session:
 * Download the zip file
 * Run the installer
 * you should now have the software installed in your machine
-
-
-
-
-
-
 
