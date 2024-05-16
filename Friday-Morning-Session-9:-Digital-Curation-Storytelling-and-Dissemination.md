@@ -2,7 +2,7 @@
 
 May 17, 2024, 10:00 am–3:30 pm (EDT)
 
-In this session, as the last step of out data lifecycle we focus on the idea of dissemination and storytelling, ways to connect data and stories and use available resources to construct narratives on the web. 
+In this session, as the last step of our data lifecycle we focus on the idea of dissemination and storytelling, ways to connect data and stories and use available resources to construct narratives on the web. 
 
 **Session Outline**
 
