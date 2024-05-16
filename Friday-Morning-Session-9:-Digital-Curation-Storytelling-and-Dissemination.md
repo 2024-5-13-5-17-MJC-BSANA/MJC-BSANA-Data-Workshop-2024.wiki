@@ -14,10 +14,10 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 
 **Resources**
 
-* [Europeana Collections] (https://www.europeana.eu/)
-* [Omeka] (https://omeka.org/)
-* [StoryMapJS] (https://storymap.knightlab.com/)
-* [StoryMap ArQJIS] (https://storymaps.arcgis.com/)
+* [Europeana Collections](https://www.europeana.eu/)
+* [Omeka](https://omeka.org/)
+* [StoryMapJS](https://storymap.knightlab.com/)
+* [StoryMap ArQJIS](https://storymaps.arcgis.com/)
 * [Exhibit](https://www.exhibit.so/)
-* [Scrollytelling] (https://editor.vev.design/)
+* [Scrollytelling](https://editor.vev.design/)
 
