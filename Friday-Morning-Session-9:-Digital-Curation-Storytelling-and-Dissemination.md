@@ -29,7 +29,7 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 
 * [Google Arts and Culture](https://artsandculture.google.com/)
 
-** Website hosting and design**
+**Website hosting and design**
 
 * [Omeka](https://www.omeka.net/signup)
 * [Wordpress] (https://wordpress.com/)
