@@ -22,9 +22,12 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 * [Internet Archive](https://archive.org/)
 * [Archaeology Data Service](https://archaeologydataservice.ac.uk/)
 * [Library of Congress](https://www.loc.gov/collections/world-digital-library/about-this-collection/)
+* [Open Context](https://opencontext.org/)
+* [Sketchfab](https://sketchfab.com/search?q=cultural+heritage&type=models)
 
 **Dissemination Platforms/Services**
 
+* [Google Arts and Culture](https://artsandculture.google.com/)
 * [Omeka](https://omeka.org/)
 * [StoryMapJS](https://storymap.knightlab.com/)
 * [StoryMap ArQJIS](https://storymaps.arcgis.com/)
