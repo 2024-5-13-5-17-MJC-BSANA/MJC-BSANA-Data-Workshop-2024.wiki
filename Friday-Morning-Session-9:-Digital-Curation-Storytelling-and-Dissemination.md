@@ -29,6 +29,7 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 
 * [Google Arts and Culture](https://artsandculture.google.com/)
 * [Omeka](https://www.omeka.net/signup)
+* [Wordpress] (https://wordpress.com/)
 * [StoryMapJS](https://storymap.knightlab.com/)
 * [StoryMap ArQJIS](https://storymaps.arcgis.com/)
 * [Exhibit](https://www.exhibit.so/)
