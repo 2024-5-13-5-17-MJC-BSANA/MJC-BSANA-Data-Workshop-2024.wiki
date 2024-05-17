@@ -28,8 +28,14 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 **Dissemination Platforms/Services**
 
 * [Google Arts and Culture](https://artsandculture.google.com/)
+
+** Website hosting and design**
+
 * [Omeka](https://www.omeka.net/signup)
 * [Wordpress] (https://wordpress.com/)
+
+**Storytelling**
+
 * [StoryMapJS](https://storymap.knightlab.com/)
 * [StoryMap ArQJIS](https://storymaps.arcgis.com/)
 * [Exhibit](https://www.exhibit.so/)
