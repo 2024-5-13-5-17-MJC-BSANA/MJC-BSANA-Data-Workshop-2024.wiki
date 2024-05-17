@@ -32,7 +32,7 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 **Website hosting and design**
 
 * [Omeka](https://www.omeka.net/signup)
-* [Wordpress] (https://wordpress.com/)
+* [Wordpress](https://wordpress.com/)
 
 **Storytelling**
 
