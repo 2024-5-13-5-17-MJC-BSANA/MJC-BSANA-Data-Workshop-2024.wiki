@@ -6,11 +6,11 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 
 **Session Outline**
 
-1. Digital curation and dissemination of cultural heritage projects.
-2. Storytelling
-3. 3D models and publication
-4. Digital Exhibitions
-5. Social Media
+1. Digital curation and challenges
+2. dissemination of cultural heritage projects.
+3. Storytelling
+4. 3D models and publication
+
 
 **Resources**
 
