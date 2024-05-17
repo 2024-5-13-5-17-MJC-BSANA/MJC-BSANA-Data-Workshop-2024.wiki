@@ -14,7 +14,17 @@ In this session, as the last step of our data lifecycle we focus on the idea of 
 
 **Resources**
 
+**Repositories**
+
 * [Europeana Collections](https://www.europeana.eu/)
+* [Digital Public Library of America](https://dp.la/)
+* [Figshare](https://figshare.com/)
+* [Internet Archive](https://archive.org/)
+* [Archaeology Data Service](https://archaeologydataservice.ac.uk/)
+* [Library of Congress](https://www.loc.gov/collections/world-digital-library/about-this-collection/)
+
+**Dissemination Platforms/Services**
+
 * [Omeka](https://omeka.org/)
 * [StoryMapJS](https://storymap.knightlab.com/)
 * [StoryMap ArQJIS](https://storymaps.arcgis.com/)
